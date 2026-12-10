@@ -1,0 +1,7 @@
+[package]
+name = "software_warframe_2026"
+version = "0.1.7"
+edition = "2021"
+
+[dependencies]
+# fyj3-5c59
