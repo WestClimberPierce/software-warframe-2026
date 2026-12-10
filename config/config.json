@@ -1,0 +1,15 @@
+{
+  "build": "fdtx-252a54",
+  "stack": [
+    "rust",
+    "php",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 753,
+  "rev": "7fxz-eb0d"
+}
