@@ -1,0 +1,9 @@
+name: sh-fdtx252a54
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# ry3n-6cd4
